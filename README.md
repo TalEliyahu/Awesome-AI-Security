@@ -230,6 +230,7 @@ Curated resources, research, and tools for securing AI systems. Managed by [AISe
 #### Tool manifest/metadata validators
 
 - **[mcp-scan](https://github.com/invariantlabs-ai/mcp-scan)** [![GitHub Repo stars](https://img.shields.io/github/stars/invariantlabs-ai/mcp-scan?logo=github&label=&style=social)](https://github.com/invariantlabs-ai/mcp-scan)
+- **[leaktap](https://github.com/vssinghh/leaktap)** [![GitHub Repo stars](https://img.shields.io/github/stars/vssinghh/leaktap?logo=github&label=&style=social)](https://github.com/vssinghh/leaktap) - Offline Rust CLI that scans local AI coding logs, SQLite state, MCP configs, and plugins for leaked secrets or risky hooks, pins live MCP tool schemas against rug-pulls, and wraps CLI/MCP sessions without root certificates.
 
 #### Agent Identity & Trust
 
