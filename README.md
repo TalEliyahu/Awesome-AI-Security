@@ -230,6 +230,7 @@ Curated resources, research, and tools for securing AI systems. Managed by [AISe
 #### Tool manifest/metadata validators
 
 - **[mcp-scan](https://github.com/invariantlabs-ai/mcp-scan)** [![GitHub Repo stars](https://img.shields.io/github/stars/invariantlabs-ai/mcp-scan?logo=github&label=&style=social)](https://github.com/invariantlabs-ai/mcp-scan)
+- **[mcp-audit](https://github.com/abhi12337/mcp-audit)** [![GitHub Repo stars](https://img.shields.io/github/stars/abhi12337/mcp-audit?logo=github&label=&style=social)](https://github.com/abhi12337/mcp-audit) - Static security audit for MCP client configs (Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Cline, Gemini CLI, Zed) and MCP server code in TypeScript and Python. Flags hard-coded tokens, unpinned `npx -y`/`uvx` launches, broad filesystem roots and plain-http remotes, and traces model-controlled tool arguments into shell, file, SQL and HTTP calls. Zero dependencies; never connects to a server.
 
 #### Agent Identity & Trust
 
