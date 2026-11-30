@@ -185,6 +185,7 @@ Curated resources, research, and tools for securing AI systems. Managed by [AISe
 *Prevent credential exfiltration by ensuring AI agents never access raw API keys; inject secrets at request time via proxy gateways.*
 
 - **[OneCLI](https://github.com/onecli/onecli)** [![GitHub Repo stars](https://img.shields.io/github/stars/onecli/onecli?logo=github&label=&style=social)](https://github.com/onecli/onecli) – Open-source credential vault for AI agents. Rust HTTP gateway intercepts agent requests and injects API credentials transparently; AES-256-GCM encryption, per-agent scoped tokens, full audit trail.
+- **[gatehouse-issuer](https://github.com/nickgeorgeseo/gatehouse-issuer)** [![GitHub Repo stars](https://img.shields.io/github/stars/nickgeorgeseo/gatehouse-issuer?logo=github&label=&style=social)](https://github.com/nickgeorgeseo/gatehouse-issuer) – Open-source OAuth token issuer for AI agents and MCP servers. The agent never holds the user's token: it trades it (RFC 8693) for its own ES256 token that works at one MCP server, allows only what the user and the agent may both do, and expires in 5 minutes. Validated offline via JWKS; Python and dependency-free TypeScript validators.
 
 ### Prompt-Injection Detection & Mitigation
 *Detect and stop prompt-injection (direct/indirect) across inputs, context, and outputs; filter hostile content before it reaches tools or models.*
