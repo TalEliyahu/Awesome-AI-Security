@@ -326,6 +326,8 @@ Curated resources, research, and tools for securing AI systems. Managed by [AISe
 
 - **[Presidio](https://github.com/microsoft/presidio)** [![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/presidio?logo=github&label=&style=social)](https://github.com/microsoft/presidio) - PII/PHI detection & redaction for text, images, and structured data; use as a pre/post-LLM DLP filter and for dataset sanitization.
 
+- **[PII Security Module](https://github.com/lonerry/pii-service)** [![GitHub Repo stars](https://img.shields.io/github/stars/lonerry/pii-service?logo=github&label=&style=social)](https://github.com/lonerry/pii-service) - Self-hosted reversible PII masking & demasking proxy for LLMs (FastAPI, Redis with Fernet encryption, Natasha NER) with per-system policies and a fail-closed leak guard.
+
 ### Monitoring, Logging & Anomaly Detection
 *Collect AI-specific security logs/signals; detect abuse patterns (PI/jailbreak/leakage), enrich alerts, and support forensics.*
 
