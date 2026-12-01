@@ -229,6 +229,7 @@ Curated resources, research, and tools for securing AI systems. Managed by [AISe
 
 #### Tool manifest/metadata validators
 
+- **[DevLab MCP Scanner](https://github.com/devlab-group/mcp-scanner)** [![GitHub Repo stars](https://img.shields.io/github/stars/devlab-group/mcp-scanner?logo=github&label=&style=social)](https://github.com/devlab-group/mcp-scanner) - Open-source scanner for MCP source code, packages, and live servers; traces tool inputs to command, file, and network sinks and reports coverage gaps.
 - **[mcp-scan](https://github.com/invariantlabs-ai/mcp-scan)** [![GitHub Repo stars](https://img.shields.io/github/stars/invariantlabs-ai/mcp-scan?logo=github&label=&style=social)](https://github.com/invariantlabs-ai/mcp-scan)
 
 #### Agent Identity & Trust
