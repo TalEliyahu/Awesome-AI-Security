@@ -366,6 +366,7 @@ Guidance and standards for securing the AI/ML software supply chain (models, dat
 ### Third-Party Assessment
 *Questionnaires and templates to assess external vendors, model providers, and integrators for security, privacy, and compliance.*
 
+- [AI Tool Safety Ratings](https://simgate.net) — A free directory of Safe, Careful, or Avoid verdicts on whether an AI tool is reasonable for ordinary business data, taken from vendor pages.
 - **FS-ISAC - Generative AI Vendor Evaluation & Qualitative Risk Assessment** - [Assessment Tool XLSX](https://www.fsisac.com/hubfs/Knowledge/AI/FSISAC_GenerativeAI-VendorEvaluation&QualitativeRiskAssessmentTool.xlsx) • [Guide PDF](https://www.fsisac.com/hubfs/Knowledge/AI/FSISAC_GenerativeAI-VendorEvaluation&QualitativeRiskAssessment.pdf) - Vendor due-diligence toolkit for GenAI: risk tiering by use case, integration and data sensitivity; questionnaires across privacy, security, model development and validation, integration, legal and compliance; auto-generated reporting.
 
 ---
