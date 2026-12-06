@@ -707,6 +707,7 @@ Adversarial prompt datasets-both text-only and multimodal-designed to bypass saf
 - [AIAAIC Repository](https://www.aiaaic.org/aiaaic-repository/ai-algorithmic-and-automation-incidents)
 - [OECD.AI - AIM: AI Incidents and Hazards Monitor](https://oecd.ai/en/incidents)
 - [AVID - AI Vulnerability Database](https://avidml.org/) - Open, taxonomy-driven catalog of AI failure modes; Vulnerabilities, Reports map incidents to failure modes/lifecycle stages.
+- [AI Security Incidents Catalog](https://github.com/SeaBar26/ai-security-incidents-catalog) — A catalogued database of 112 AI security incidents, breaches, and AI-enabled hacks, with analysis and defenses. Updated weekly.
 
 ### Publicly Disclosed Vulnerabilities
 Vulnerabilities disclosed in the last 12 months. Related attack patterns, campaigns, malware, and research items are listed separately below.
