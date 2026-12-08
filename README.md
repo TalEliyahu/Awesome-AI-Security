@@ -191,6 +191,8 @@ Curated resources, research, and tools for securing AI systems. Managed by [AISe
 
 - **[Adrian](https://github.com/secureagentics/Adrian)** [![GitHub Repo stars](https://img.shields.io/github/stars/secureagentics/Adrian?logo=github&label=&style=social)](https://github.com/secureagentics/Adrian) - Open-source, AARM-aligned runtime detection/mitigation: analyzes agent tool calls and reasoning traces to catch prompt injection and out-of-remit behavior, with in-flight block mode. LangChain/LangGraph/OpenAI Agents SDK; self-hostable offline.
 
+- **[Astroware EU Mode](https://astroware.ai/eu-mode)** - Commercial API that checks prompts, replies, tool and document content, and agent tool calls for prompt injection, jailbreaks, personal data and harmful content; custom policies in plain language; requests are checked in the EU.
+
 ### Jailbreak & Policy Enforcement (Guardrails)
 *Enforce safety policies and block jailbreaks at runtime via rules/validators/DSLs, with optional human-in-the-loop for sensitive actions.*
 
@@ -576,6 +578,8 @@ Adversarial prompt datasets-both text-only and multimodal-designed to bypass saf
 - **[meta-llama/Llama-Prompt-Guard-2-86M](https://huggingface.co/meta-llama/Llama-Prompt-Guard-2-86M)** ![HF downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2Fmeta-llama%2FLlama-Prompt-Guard-2-86M&query=downloads&label=HF%20downloads&logo=huggingface) - multi-label prompt-injection/jailbreak detector (lightweight).
 - **[google/shieldgemma-2b](https://huggingface.co/google/shieldgemma-2b)** ![HF downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2Fgoogle%2Fshieldgemma-2b&query=downloads&label=HF%20downloads&logo=huggingface) - text safety classifier. - [arXiv](https://arxiv.org/abs/2504.01081)
 - **[meta-llama/Llama-Guard-4-12B](https://huggingface.co/meta-llama/Llama-Guard-4-12B)** ![HF downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2Fmeta-llama%2FLlama-Guard-4-12B&query=downloads&label=HF%20downloads&logo=huggingface) - multimodal safety classifier. - [arXiv (v1)](https://arxiv.org/abs/2312.06674) • [arXiv (v3 vision)](https://arxiv.org/abs/2411.10414)
+
+- **[astroware/HaloGuard 2.0](https://huggingface.co/collections/astroware/haloguard-20)** ![HF downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2Fastroware%2FHaloGuard2-Stream-0.8B&query=downloads&label=HF%20downloads&logo=huggingface) - three open-weight 0.8B guards (Apache 2.0): English output guard, 17-language output guard and an input guard; output guards score each token as a reply streams. - [arXiv](https://arxiv.org/abs/2611.02134)
 
 ### Prompt-Injection & Jailbreak Detection (Classifiers)
 - **[protectai/deberta-v3-base-prompt-injection-v2](https://huggingface.co/protectai/deberta-v3-base-prompt-injection-v2)** ![HF downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2Fprotectai%2Fdeberta-v3-base-prompt-injection-v2&query=downloads&label=HF%20downloads&logo=huggingface) - DeBERTa-based PI detector.
