@@ -245,6 +245,7 @@ Curated resources, research, and tools for securing AI systems. Managed by [AISe
 - **[E2B](https://github.com/e2b-dev/E2B)** [![GitHub Repo stars](https://img.shields.io/github/stars/e2b-dev/E2B?logo=github&label=&style=social)](https://github.com/e2b-dev/E2B) - SDK + self-hostable infra to run untrusted, LLM-generated code in isolated cloud sandboxes (Firecracker microVMs).
 
 - **[microsandbox](https://github.com/microsandbox/microsandbox)** [![GitHub Repo stars](https://img.shields.io/github/stars/microsandbox/microsandbox?logo=github&label=&style=social)](https://github.com/e2b-dev/E2B) - self-hosted microVM (libkrun) sandbox for untrusted AI/user code.
+- **[Agent Network Access Probe](https://github.com/trustabl/agent-network-access-probe)** [![GitHub Repo stars](https://img.shields.io/github/stars/trustabl/agent-network-access-probe?logo=github&label=&style=social)](https://github.com/trustabl/agent-network-access-probe) - Runs agent tools in an OpenShell or Docker sandbox, records the network destinations they reach, and drafts a least-privilege network policy from that evidence.
 
 ### Confidential & Verifiable Inference (PCC/TEEs)
 *Run AI models inside attested TEEs with end-to-end encryption, auditability, and unlinkable requests so prompts and outputs never leave the secure boundary.*
@@ -261,6 +262,7 @@ Curated resources, research, and tools for securing AI systems. Managed by [AISe
 ### Code Review
 - **[Claude Code Security Reviewer](https://github.com/anthropics/claude-code-security-review)** [![GitHub Repo stars](https://img.shields.io/github/stars/anthropics/claude-code-security-review?logo=github&label=&style=social)](https://github.com/anthropics/claude-code-security-review) - An AI-powered security review GitHub Action using Claude to analyze code changes for security vulnerabilities.
 - **[Vulnhuntr](https://github.com/protectai/vulnhuntr)** [![GitHub Repo stars](https://img.shields.io/github/stars/protectai/vulnhuntr?logo=github&label=&style=social)](https://github.com/protectai/vulnhuntr) - Vulnhuntr leverages the power of LLMs to automatically create and analyze entire code call chains starting from remote user input and ending at server output for detection of complex, multi-step, security-bypassing vulnerabilities that go far beyond what traditional static code analysis tools are capable of performing.
+- **[Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer)** [![GitHub Repo stars](https://img.shields.io/github/stars/trustabl/agent-reliability-analyzer?logo=github&label=&style=social)](https://github.com/trustabl/agent-reliability-analyzer) - Deterministic static scanner for AI agent code (Claude Agent SDK, OpenAI Agents SDK, Google ADK, MCP servers) that flags missing guardrails, timeouts and unsafe tool definitions, with SARIF output.
   
 ### Red-Teaming Harnesses & Automated Security Testing
 *Automate attack suites (prompt-injection, leakage, jailbreak, goal-based tasks) in CI; score results and produce regression evidence.*
