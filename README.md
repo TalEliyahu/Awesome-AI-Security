@@ -96,6 +96,7 @@ Curated resources, research, and tools for securing AI systems. Managed by [AISe
 - [OWASP - LLM Exploit Generation](https://genai.owasp.org/resource/owasp-llm-exploit-generation-v1-0-pdf/)
 - [CSA - Agentic AI Red Teaming Guide](https://cloudsecurityalliance.org/artifacts/agentic-ai-red-teaming-guide)
 - [OWASP AI Testing Guide](https://github.com/OWASP/www-project-ai-testing-guide) [![GitHub stars](https://img.shields.io/github/stars/OWASP/www-project-ai-testing-guide?style=social)](https://github.com/OWASP/www-project-ai-testing-guide) – Guide that provides comprehensive, structured methodologies and best practices for testing artificial intelligence systems.
+- [FORED.ID Audit & OLEG x402 MCP](https://fored.id/audit) - Automated website, API, and MCP security auditing with instant fix reports and 435 MCP/x402 verification tools (`https://x402.fored.id/mcp`).
 
 ### Implementation Guides & Patterns
 
