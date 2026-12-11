@@ -14,6 +14,7 @@
 - [Endor Labs](https://docs.endorlabs.com/deployment/ide/mcp/)
 - [Fluid Attacks](https://docs.fluidattacks.com/mcp/)
 - [GitGuardian](https://github.com/GitGuardian/gg-mcp) [![](https://img.shields.io/github/stars/GitGuardian/gg-mcp?label=)](https://github.com/GitGuardian/gg-mcp)
+- [HailBytes Security](https://github.com/HailBytes/security-mcp) [![](https://img.shields.io/github/stars/HailBytes/security-mcp?label=)](https://github.com/HailBytes/security-mcp)
 - [Masquerade (redaction)](https://github.com/postralai/masquerade) [![](https://img.shields.io/github/stars/postralai/masquerade?label=)](https://github.com/postralai/masquerade)
 - [MCPIgnore Filesystem](https://github.com/CyberhavenInc/filesystem-mcpignore) [![](https://img.shields.io/github/stars/CyberhavenInc/filesystem-mcpignore?label=)](https://github.com/CyberhavenInc/filesystem-mcpignore)
 - [Nikto MCP](https://github.com/weldpua2008/nikto-mcp) [![](https://img.shields.io/github/stars/weldpua2008/nikto-mcp?label=)](https://github.com/weldpua2008/nikto-mcp)
