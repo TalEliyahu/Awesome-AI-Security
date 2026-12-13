@@ -230,6 +230,8 @@ Curated resources, research, and tools for securing AI systems. Managed by [AISe
 #### Tool manifest/metadata validators
 
 - **[mcp-scan](https://github.com/invariantlabs-ai/mcp-scan)** [![GitHub Repo stars](https://img.shields.io/github/stars/invariantlabs-ai/mcp-scan?logo=github&label=&style=social)](https://github.com/invariantlabs-ai/mcp-scan)
+- **[Webin AgentRules Guard](https://github.com/webinstudio-plugins/webin-agent-rules-guard)** [![GitHub Repo stars](https://img.shields.io/github/stars/webinstudio-plugins/webin-agent-rules-guard?logo=github&label=&style=social)](https://github.com/webinstudio-plugins/webin-agent-rules-guard) - 100% offline security scanner, VS Code/Cursor extension, zero-dep CLI (`npx`) & GitHub Action for `AGENTS.md`, `CLAUDE.md`, `.cursorrules`, and `SKILL.md` catching invisible Unicode BiDi/zero-width/Tag (`U+E0000`) backdoors, prompt injection, exfil & secrets with `--fix` and SARIF 2.1.0 output.
+- **[Webin MCP Guard](https://github.com/webinstudio-plugins/webin-mcp-guard)** [![GitHub Repo stars](https://img.shields.io/github/stars/webinstudio-plugins/webin-mcp-guard?logo=github&label=&style=social)](https://github.com/webinstudio-plugins/webin-mcp-guard) - 100% offline `mcp.json` & Claude Desktop config validator, hardcoded API key redactor (`--fix` -> `${ENV_VAR}`), multi-model tool-schema token cost calculator, CLI & GitHub Action with SARIF 2.1.0 export.
 
 #### Agent Identity & Trust
 
