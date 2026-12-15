@@ -196,6 +196,8 @@ Curated resources, research, and tools for securing AI systems. Managed by [AISe
 
 - **[NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails)** [![GitHub Repo stars](https://img.shields.io/github/stars/NVIDIA/NeMo-Guardrails?logo=github&label=&style=social)](https://github.com/NVIDIA/NeMo-Guardrails)
 - **[LLM Guard](https://github.com/protectai/llm-guard)** [![GitHub Repo stars](https://img.shields.io/github/stars/protectai/llm-guard?logo=github&label=&style=social)](https://github.com/protectai/llm-guard)
+- [Solstrel MCP Guard](https://github.com/Solstrel-Labs/solstrel-mcp-guard) - Compact 11-84 MB CPU ONNX models for prompt-injection, indirect RAG hijack, and MCP tool-poisoning detection (`pip install solstrel-guard`).
+- [Solstrel PII Redactor EU](https://github.com/Solstrel-Labs/solstrel-pii-redactor-eu) - Compact 10.5-83 MB CPU ONNX models for 6-language EU PII & secrets reversible pseudonymisation with 0.00% real Python code FPR (`pip install solstrel-pii`).
 - **[Llama Guard](https://github.com/meta-llama/PurpleLlama/tree/main/Llama-Guard4)** [![GitHub Repo stars](https://img.shields.io/github/stars/meta-llama/PurpleLlama?logo=github&label=&style=social)](https://github.com/meta-llama/PurpleLlama)
 - **[LlamaFirewall](https://github.com/meta-llama/PurpleLlama/tree/main/LlamaFirewall)** [![GitHub Repo stars](https://img.shields.io/github/stars/meta-llama/PurpleLlama?logo=github&label=&style=social)](https://github.com/meta-llama/PurpleLlama)
 - **[Code Shield](https://github.com/meta-llama/PurpleLlama/tree/main/CodeShield)** [![GitHub Repo stars](https://img.shields.io/github/stars/meta-llama/PurpleLlama?logo=github&label=&style=social)](https://github.com/meta-llama/PurpleLlama)
