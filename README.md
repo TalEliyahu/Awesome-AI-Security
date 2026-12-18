@@ -230,6 +230,7 @@ Curated resources, research, and tools for securing AI systems. Managed by [AISe
 #### Tool manifest/metadata validators
 
 - **[mcp-scan](https://github.com/invariantlabs-ai/mcp-scan)** [![GitHub Repo stars](https://img.shields.io/github/stars/invariantlabs-ai/mcp-scan?logo=github&label=&style=social)](https://github.com/invariantlabs-ai/mcp-scan)
+- **[mcp-safeguard](https://github.com/SyedAnas01/mcp-safeguard)** [![GitHub Repo stars](https://img.shields.io/github/stars/SyedAnas01/mcp-safeguard?logo=github&label=&style=social)](https://github.com/SyedAnas01/mcp-safeguard) - Checks MCP client configs and the packages they launch (OSV malware/vulns, typosquats, unpinned versions), scans tool definitions for poisoning, and confirms SSRF and command injection by booting the server locally.
 
 #### Agent Identity & Trust
 
