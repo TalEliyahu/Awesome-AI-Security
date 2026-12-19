@@ -190,6 +190,7 @@ Curated resources, research, and tools for securing AI systems. Managed by [AISe
 *Detect and stop prompt-injection (direct/indirect) across inputs, context, and outputs; filter hostile content before it reaches tools or models.*
 
 - **[Adrian](https://github.com/secureagentics/Adrian)** [![GitHub Repo stars](https://img.shields.io/github/stars/secureagentics/Adrian?logo=github&label=&style=social)](https://github.com/secureagentics/Adrian) - Open-source, AARM-aligned runtime detection/mitigation: analyzes agent tool calls and reasoning traces to catch prompt injection and out-of-remit behavior, with in-flight block mode. LangChain/LangGraph/OpenAI Agents SDK; self-hostable offline.
+- **[Preflight](https://github.com/bradyuan/preflight)** [![GitHub Repo stars](https://img.shields.io/github/stars/bradyuan/preflight?logo=github&label=&style=social)](https://github.com/bradyuan/preflight) - Deterministic, human-written policy checks on every agent tool call (file paths, shell segments, HTTP hosts, secret egress) before it runs; no model judges another model. Ships a labeled held-out benchmark and an injection matrix on local models.
 
 ### Jailbreak & Policy Enforcement (Guardrails)
 *Enforce safety policies and block jailbreaks at runtime via rules/validators/DSLs, with optional human-in-the-loop for sensitive actions.*
