@@ -230,6 +230,7 @@ Curated resources, research, and tools for securing AI systems. Managed by [AISe
 #### Tool manifest/metadata validators
 
 - **[mcp-scan](https://github.com/invariantlabs-ai/mcp-scan)** [![GitHub Repo stars](https://img.shields.io/github/stars/invariantlabs-ai/mcp-scan?logo=github&label=&style=social)](https://github.com/invariantlabs-ai/mcp-scan)
+- **[raivana](https://github.com/michaelcgood/raivana)** [![GitHub Repo stars](https://img.shields.io/github/stars/michaelcgood/raivana?logo=github&label=&style=social)](https://github.com/michaelcgood/raivana) — Offline check of MCP client configs for server combinations giving one agent session private data, untrusted input and egress; exports a blocking hook, Cedar and Rego.
 
 #### Agent Identity & Trust
 
