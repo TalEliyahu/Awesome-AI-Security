@@ -230,7 +230,7 @@ Curated resources, research, and tools for securing AI systems. Managed by [AISe
 #### Tool manifest/metadata validators
 
 - **[mcp-scan](https://github.com/invariantlabs-ai/mcp-scan)** [![GitHub Repo stars](https://img.shields.io/github/stars/invariantlabs-ai/mcp-scan?logo=github&label=&style=social)](https://github.com/invariantlabs-ai/mcp-scan)
-
+- **[SHURI](https://github.com/kukrejaagirish/shuri-mcp-security)** [![GitHub Repo stars](https://img.shields.io/github/stars/kukrejaagirish/shuri-mcp-security?logo=github&label=&style=social)](https://github.com/kukrejaagirish/shuri-mcp-security) - Zero-dependency static scanner for MCP server configs and AI coding-agent rule files (`AGENTS.md`, `CLAUDE.md`, `.cursorrules`) that flags invisible-Unicode prompt injection, tool-description poisoning and unpinned package sources, with SARIF 2.1.0 output and a GitHub Action.
 #### Agent Identity & Trust
 
 #### Servers & Dev tooling
