@@ -207,6 +207,7 @@ Curated resources, research, and tools for securing AI systems. Managed by [AISe
 - **[ModelScan](https://github.com/protectai/modelscan)** [![GitHub Repo stars](https://img.shields.io/github/stars/protectai/modelscan?logo=github&label=&style=social)](https://github.com/protectai/modelscan)
 - **[Fickling](https://github.com/trailofbits/fickling)** [![GitHub Repo stars](https://img.shields.io/github/stars/trailofbits/fickling?logo=github&label=&style=social)](https://github.com/trailofbits/fickling)
 - **[picklescan](https://github.com/mmaitre314/picklescan)** [![GitHub Repo stars](https://img.shields.io/github/stars/mmaitre314/picklescan?logo=github&label=&style=social)](https://github.com/mmaitre314/picklescan)
+- **[WeightLock Go](https://github.com/redpeak-software/weightlock-go)** [![GitHub Repo stars](https://img.shields.io/github/stars/redpeak-software/weightlock-go?logo=github&label=&style=social)](https://github.com/redpeak-software/weightlock-go) — Pure-Go static security, weight-integrity, and lockfile SBOM scanner for PyTorch pickle, `.safetensors`, and `.gguf` model artifacts without executing Python.
 
 ### Model Identification & Provenance (Fingerprinting)
 *Black-box fingerprinting to identify the underlying LLM/version behind an application or API and to support provenance verification, useful for model discovery, access control (allowlists), vendor due diligence, incident response, and audits.*
