@@ -3,11 +3,19 @@
 A curated list of recent research relevant to AI security.
 
 ## Table of Contents
+- [October 2026](#october-2026)
 - [February 2026](#february-2026)
+- [October 2025](#october-2025)
 - [August 2025](#august-2025)
 - [July 2025](#july-2025)
 - [June 2025](#june-2025)
 - [May 2025](#may-2025)
+
+## October 2026
+
+- 📖 **[Where You Inject Matters: The Trust Region Effect in LLM Agents](https://arxiv.org/abs/2610.38867)** — Holds injection content fixed and varies its placement, showing that agents trust some regions of their environment (e.g., README/TODO files) more than others.
+
+---
 
 ## March 2026
 
@@ -18,6 +26,14 @@ A curated list of recent research relevant to AI security.
 ## February 2026
 
 - 📖 **[Breaking Agent Backbones: Evaluating the Security of Backbone LLMs in AI Agents](https://arxiv.org/abs/2510.22620)** — Introduces "threat snapshots" to identify where backbone LLM vulnerabilities propagate to agent-level risks; the b³ benchmark evaluates 34 LLMs against 194,331 crowdsourced adversarial attacks and finds reasoning capability (not model size) correlates with security. [ICLR 2026]
+
+---
+
+## October 2025
+
+- 📖 **[BlueCodeAgent: A Blue Teaming Agent Powered by Automated Red Teaming for CodeGen AI](https://arxiv.org/abs/2510.18131)** — Uses automated red teaming to generate risky cases, then detects risks through constitution summarization and dynamic code analysis. [ICML 2026] [[Code](https://github.com/1mocat/BlueCodeAgent)]
+
+- 📖 **[RedCodeAgent: Automatic Red-teaming Agent against Diverse Code Agents](https://arxiv.org/abs/2510.02609)** — Red-teaming agent that uses an adaptive memory to select and combine jailbreak tools against code agents, with attacks judged by sandboxed execution. [ICLR 2026] [[Code](https://github.com/1mocat/RedCodeAgent)]
 
 ---
 
