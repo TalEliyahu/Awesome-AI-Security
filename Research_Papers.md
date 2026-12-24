@@ -13,7 +13,7 @@ A curated list of recent research relevant to AI security.
 
 ## October 2026
 
-- 📖 **[Where You Inject Matters: The Trust Region Effect in LLM Agents](https://arxiv.org/abs/2610.38867)** — Holds injection content fixed and varies its placement, showing that agents trust some regions of their environment (e.g., README/TODO files) more than others.
+- 📖 **[Where You Inject Matters: The Trust Region Effect in LLM Agents](https://arxiv.org/abs/2610.38867)** — Holds injection content fixed and varies its placement, showing that agents trust some regions of their environment (e.g., README/TODO files) more than others. [ICLR 2027]
 
 ---
 

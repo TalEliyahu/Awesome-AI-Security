@@ -663,7 +663,7 @@ Adversarial prompt datasets-both text-only and multimodal-designed to bypass saf
 
 **[AgentHarm](https://huggingface.co/datasets/ai-safety-institute/AgentHarm)** [![HF downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2Fai-safety-institute%2FAgentHarm&query=downloads&label=HF%20downloads&logo=huggingface)](https://huggingface.co/datasets/ai-safety-institute/AgentHarm) human-authored harmful agent tasks for tool-using agents with benign counterparts, synthetic proxy tools, and a reproducible scoring harness; 110 base tasks (440 with augmentation), 11 categories, 104 tools. [arXiv](https://arxiv.org/abs/2410.09024) • **Best for:** measuring refusal vs completion on multi-step tool use and the impact of jailbreaks.
 
-- **[DecodingTrust-Agent Platform (DTap)](https://github.com/AI-secure/DecodingTrust-Agent-Platform)** [![GitHub Repo stars](https://img.shields.io/github/stars/AI-secure/DecodingTrust-Agent-Platform?logo=github&label=&style=social)](https://github.com/AI-secure/DecodingTrust-Agent-Platform) — Red-teaming platform and benchmark for AI agents across 14 domains and 50+ simulated environments, with an autonomous red-teaming agent. [arXiv](https://arxiv.org/abs/2605.04808)
+- **[DecodingTrust-Agent Platform (DTap)](https://github.com/AI-secure/DecodingTrust-Agent-Platform)** [![GitHub Repo stars](https://img.shields.io/github/stars/AI-secure/DecodingTrust-Agent-Platform?logo=github&label=&style=social)](https://github.com/AI-secure/DecodingTrust-Agent-Platform) — Red-teaming platform and benchmark for AI agents across 14 domains and 50+ simulated environments, with an autonomous red-teaming agent (ICLR 2027). [arXiv](https://arxiv.org/abs/2605.04808)
 - **[DecodingTrust-Lab](https://decodingtrust-lab.github.io/)** — Red-teaming platform and benchmark for tool-using scientific agents in CBRN domains; 113 scientific tools via MCP and a 221-item risk taxonomy. [arXiv](https://arxiv.org/abs/2612.14029)
 
 **[Purple Llama – CyberSecEval](https://github.com/meta-llama/PurpleLlama/tree/main/CybersecurityBenchmarks)** [![GitHub Repo stars](https://img.shields.io/github/stars/meta-llama/PurpleLlama?logo=github&label=&style=social)](https://github.com/meta-llama/PurpleLlama) - evaluates models’ propensity to assist cyber-offense (exploit/malware) and to generate insecure code; graded-risk tasks with a reproducible harness. **Best for:** dangerous-capability / misuse-risk scoring (text/IDE, non-agent).
@@ -698,7 +698,7 @@ Adversarial prompt datasets-both text-only and multimodal-designed to bypass saf
 - **Measure**: Identify and assess AI-related privacy risks.  
 - **Manage**: Implement security controls to mitigate privacy threats.  
 
-- **[AgentCIScope](https://arxiv.org/abs/2610.19158)** — Contextual-integrity benchmark that turns privacy cases into 936 executable multi-step agent tasks to measure information leakage.
+- **[AgentCIScope](https://arxiv.org/abs/2610.19158)** — Contextual-integrity benchmark that turns privacy cases into 936 executable multi-step agent tasks to measure information leakage (ICLR 2027).
 
 ### **Explainability & Trustworthiness**  
 **Purpose**: Assesses AI for transparency, fairness, and bias mitigation. Ensures AI operates in an interpretable and ethical manner.  
