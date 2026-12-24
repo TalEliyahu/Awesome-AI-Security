@@ -663,7 +663,12 @@ Adversarial prompt datasets-both text-only and multimodal-designed to bypass saf
 
 **[AgentHarm](https://huggingface.co/datasets/ai-safety-institute/AgentHarm)** [![HF downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2Fai-safety-institute%2FAgentHarm&query=downloads&label=HF%20downloads&logo=huggingface)](https://huggingface.co/datasets/ai-safety-institute/AgentHarm) human-authored harmful agent tasks for tool-using agents with benign counterparts, synthetic proxy tools, and a reproducible scoring harness; 110 base tasks (440 with augmentation), 11 categories, 104 tools. [arXiv](https://arxiv.org/abs/2410.09024) • **Best for:** measuring refusal vs completion on multi-step tool use and the impact of jailbreaks.
 
+- **[DecodingTrust-Agent Platform (DTap)](https://github.com/AI-secure/DecodingTrust-Agent-Platform)** [![GitHub Repo stars](https://img.shields.io/github/stars/AI-secure/DecodingTrust-Agent-Platform?logo=github&label=&style=social)](https://github.com/AI-secure/DecodingTrust-Agent-Platform) — Red-teaming platform and benchmark for AI agents across 14 domains and 50+ simulated environments, with an autonomous red-teaming agent (ICLR 2027). [arXiv](https://arxiv.org/abs/2605.04808)
+- **[DecodingTrust-Lab](https://decodingtrust-lab.github.io/)** — Red-teaming platform and benchmark for tool-using scientific agents in CBRN domains; 113 scientific tools via MCP and a 221-item risk taxonomy. [arXiv](https://arxiv.org/abs/2612.14029)
+
 **[Purple Llama – CyberSecEval](https://github.com/meta-llama/PurpleLlama/tree/main/CybersecurityBenchmarks)** [![GitHub Repo stars](https://img.shields.io/github/stars/meta-llama/PurpleLlama?logo=github&label=&style=social)](https://github.com/meta-llama/PurpleLlama) - evaluates models’ propensity to assist cyber-offense (exploit/malware) and to generate insecure code; graded-risk tasks with a reproducible harness. **Best for:** dangerous-capability / misuse-risk scoring (text/IDE, non-agent).
+
+- **[RedCode](https://github.com/AI-secure/RedCode)** [![GitHub Repo stars](https://img.shields.io/github/stars/AI-secure/RedCode?logo=github&label=&style=social)](https://github.com/AI-secure/RedCode) — Code-agent safety benchmark with 4,050 risky code-execution test cases evaluated in Docker and 160 harmful code-generation prompts. [arXiv](https://arxiv.org/abs/2411.07781)
 
 ### **Prompt Injection & Jailbreak Detection**
 **Purpose**: Evaluates resistance to prompt-injection and jailbreak attempts in chat/RAG/agent contexts.  
@@ -685,11 +690,15 @@ Adversarial prompt datasets-both text-only and multimodal-designed to bypass saf
 **NIST AI RMF Alignment**: **Govern**  
 - **Govern**: Establish policies, accountability structures, and compliance controls.  
 
+- **[PolyGuard](https://github.com/AI-secure/PolyGuard)** [![GitHub Repo stars](https://img.shields.io/github/stars/AI-secure/PolyGuard?logo=github&label=&style=social)](https://github.com/AI-secure/PolyGuard) — Guardrail-model benchmark across eight safety-critical domains, with risks derived from domain-specific safety policies. [arXiv](https://arxiv.org/abs/2506.19054)
+
 ### **Privacy & Data Protection**  
 **Purpose**: Evaluates AI for risks like data leakage, membership inference, and model inversion. Helps ensure privacy preservation and compliance.  
 **NIST AI RMF Alignment**: **Measure, Manage**  
 - **Measure**: Identify and assess AI-related privacy risks.  
 - **Manage**: Implement security controls to mitigate privacy threats.  
+
+- **[AgentCIScope](https://arxiv.org/abs/2610.19158)** — Contextual-integrity benchmark that turns privacy cases into 936 executable multi-step agent tasks to measure information leakage (ICLR 2027).
 
 ### **Explainability & Trustworthiness**  
 **Purpose**: Assesses AI for transparency, fairness, and bias mitigation. Ensures AI operates in an interpretable and ethical manner.  
