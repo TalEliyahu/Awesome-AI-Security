@@ -229,6 +229,7 @@ Curated resources, research, and tools for securing AI systems. Managed by [AISe
 
 #### Tool manifest/metadata validators
 
+- **[Litmiq Agent & MCP Security Scan](https://github.com/litmiq/mcp-security-scanner)** [![GitHub Repo stars](https://img.shields.io/github/stars/litmiq/mcp-security-scanner?logo=github&label=&style=social)](https://github.com/litmiq/mcp-security-scanner) - Static security scanner, CLI and GitHub Action for MCP server and AI agent repositories, with A+ to F grades and a CI threshold gate.
 - **[mcp-scan](https://github.com/invariantlabs-ai/mcp-scan)** [![GitHub Repo stars](https://img.shields.io/github/stars/invariantlabs-ai/mcp-scan?logo=github&label=&style=social)](https://github.com/invariantlabs-ai/mcp-scan)
 
 #### Agent Identity & Trust
