@@ -326,6 +326,8 @@ Curated resources, research, and tools for securing AI systems. Managed by [AISe
 
 - **[Presidio](https://github.com/microsoft/presidio)** [![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/presidio?logo=github&label=&style=social)](https://github.com/microsoft/presidio) - PII/PHI detection & redaction for text, images, and structured data; use as a pre/post-LLM DLP filter and for dataset sanitization.
 
+- [AEGIS INFINITY Defense Enterprise](https://mb-global-marketplace-commercial.pages.dev/producto-aegis.html) — Local-first Windows x64 commercial suite (paid, offline licensing) with DLP-Guard scanning, masking, and anonymization for sensitive prompts and outputs before sharing with AI tools.
+
 ### Monitoring, Logging & Anomaly Detection
 *Collect AI-specific security logs/signals; detect abuse patterns (PI/jailbreak/leakage), enrich alerts, and support forensics.*
 
