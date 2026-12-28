@@ -194,6 +194,7 @@ Curated resources, research, and tools for securing AI systems. Managed by [AISe
 ### Jailbreak & Policy Enforcement (Guardrails)
 *Enforce safety policies and block jailbreaks at runtime via rules/validators/DSLs, with optional human-in-the-loop for sensitive actions.*
 
+- **[Alook Claude Code Guardrails Builder](https://alook.ai/tools/claude-code-guardrails-builder)** [![GitHub Repo stars](https://img.shields.io/github/stars/alookai/alook?logo=github&label=&style=social)](https://github.com/alookai/alook) - Free, open-source (Apache-2.0), browser-local builder and tester for Claude Code `PreToolUse`/`PostToolUse` permission guardrails and `settings.json` deny/allow rules with zero data upload.
 - **[NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails)** [![GitHub Repo stars](https://img.shields.io/github/stars/NVIDIA/NeMo-Guardrails?logo=github&label=&style=social)](https://github.com/NVIDIA/NeMo-Guardrails)
 - **[LLM Guard](https://github.com/protectai/llm-guard)** [![GitHub Repo stars](https://img.shields.io/github/stars/protectai/llm-guard?logo=github&label=&style=social)](https://github.com/protectai/llm-guard)
 - **[Llama Guard](https://github.com/meta-llama/PurpleLlama/tree/main/Llama-Guard4)** [![GitHub Repo stars](https://img.shields.io/github/stars/meta-llama/PurpleLlama?logo=github&label=&style=social)](https://github.com/meta-llama/PurpleLlama)
