@@ -246,6 +246,8 @@ Curated resources, research, and tools for securing AI systems. Managed by [AISe
 
 - **[microsandbox](https://github.com/microsandbox/microsandbox)** [![GitHub Repo stars](https://img.shields.io/github/stars/microsandbox/microsandbox?logo=github&label=&style=social)](https://github.com/e2b-dev/E2B) - self-hosted microVM (libkrun) sandbox for untrusted AI/user code.
 
+- **[Strands Box Operator](https://github.com/boxfleet/strands-box-operator)** [![GitHub Repo stars](https://img.shields.io/github/stars/boxfleet/strands-box-operator?logo=github&label=&style=social)](https://github.com/boxfleet/strands-box-operator) — Kubernetes operator that runs each AI agent in a Strands Box sandbox and changes its policy while it runs, without a restart.
+
 ### Confidential & Verifiable Inference (PCC/TEEs)
 *Run AI models inside attested TEEs with end-to-end encryption, auditability, and unlinkable requests so prompts and outputs never leave the secure boundary.*
 
