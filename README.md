@@ -152,6 +152,7 @@ Curated resources, research, and tools for securing AI systems. Managed by [AISe
 
 #### Vendor & Third-Party Risk
 - **[FS-ISAC - GenAI Vendor Evaluation & Qualitative Risk Assessment](https://www.fsisac.com/)** - due-diligence toolkit with risk tiering, questionnaires, and auto-generated reports. ([Toolkit](https://www.fsisac.com/hubfs/Knowledge/AI/FSISAC_GenerativeAI-VendorEvaluation&QualitativeRiskAssessmentTool.xlsx) • [Guide](https://www.fsisac.com/hubfs/Knowledge/AI/FSISAC_GenerativeAI-VendorEvaluation&QualitativeRiskAssessment.pdf))
+- **[AIAgentSearch.ai - AI Agent Vendor Security Questionnaire](https://aiagentsearch.ai/ai-agent-security-questionnaire.html)** - ten-section questionnaire to send an AI agent vendor before a pilot, mapped to the NIST AI RMF, the OWASP Top 10 for LLM Applications and the SOC 2 Trust Services Categories.
 
 #### Privacy & Data Protection
 - **[UK ICO - AI & Data Protection Risk Toolkit](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/ai-and-data-protection-risk-toolkit/)** - Excel workbook to assess risks to individuals’ rights/freedoms from your AI system. ([Toolkit - XLSX](https://ico.org.uk/media2/kr3mveig/ai_and_data_protection_risk_toolkit_v11.xlsx))
