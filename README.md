@@ -314,7 +314,7 @@ Curated resources, research, and tools for securing AI systems. Managed by [AISe
 ### Vector/Memory Store Security
 *Harden RAG memory: isolate namespaces, sanitize queries/content, detect poisoning/outliers, and prevent secret/PII retention.*
 
-- *(none from your current list yet)*
+- **[ShieldCortex](https://github.com/Drakon-Systems-Ltd/ShieldCortex)** - MIT-licensed local memory firewall for AI agents. Scans memory writes that go through it, quarantines or blocks recognised injection and leaked credentials, and screens standing instructions written into agent memory.
 
 ### Data/Model Poisoning Defenses
 *Detect and mitigate dataset/model poisoning and backdoors; validate training/fine-tuning integrity and prune suspicious behaviors.*
