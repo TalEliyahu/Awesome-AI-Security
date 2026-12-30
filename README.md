@@ -257,6 +257,7 @@ Curated resources, research, and tools for securing AI systems. Managed by [AISe
 *Centralize auth, quotas/rate limits, cost caps, egress/DLP filters, and guardrail orchestration across all model/providers.*
 
 - **[Cerbos](https://github.com/cerbos/cerbos)** [![GitHub Repo stars](https://img.shields.io/github/stars/cerbos/cerbos?logo=github&label=&style=social)](https://github.com/cerbos/cerbos) – open-source, policy-based authorization layer for fine-grained controls in MCP servers, RAG pipelines, and other agentic systems.
+- **[Aegis](https://github.com/Aryanshanu/aegis)** [![GitHub Repo stars](https://img.shields.io/github/stars/Aryanshanu/aegis?logo=github&label=&style=social)](https://github.com/Aryanshanu/aegis) – open-source Go gateway that checks every agent tool call against OPA policy, masks secrets and PII, screens prompt injection in requests and tool outputs, and isolates misbehaving agents with a kill switch.
 
 ### Code Review
 - **[Claude Code Security Reviewer](https://github.com/anthropics/claude-code-security-review)** [![GitHub Repo stars](https://img.shields.io/github/stars/anthropics/claude-code-security-review?logo=github&label=&style=social)](https://github.com/anthropics/claude-code-security-review) - An AI-powered security review GitHub Action using Claude to analyze code changes for security vulnerabilities.
