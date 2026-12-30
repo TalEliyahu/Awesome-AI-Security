@@ -190,6 +190,7 @@ Curated resources, research, and tools for securing AI systems. Managed by [AISe
 *Detect and stop prompt-injection (direct/indirect) across inputs, context, and outputs; filter hostile content before it reaches tools or models.*
 
 - **[Adrian](https://github.com/secureagentics/Adrian)** [![GitHub Repo stars](https://img.shields.io/github/stars/secureagentics/Adrian?logo=github&label=&style=social)](https://github.com/secureagentics/Adrian) - Open-source, AARM-aligned runtime detection/mitigation: analyzes agent tool calls and reasoning traces to catch prompt injection and out-of-remit behavior, with in-flight block mode. LangChain/LangGraph/OpenAI Agents SDK; self-hostable offline.
+- **[bastionlab-guard](https://github.com/Bastion-Lab/guardrail-benchmarks)** [![GitHub Repo stars](https://img.shields.io/github/stars/Bastion-Lab/guardrail-benchmarks?logo=github&label=&style=social)](https://github.com/Bastion-Lab/guardrail-benchmarks) - Apache-2.0 CPU-first local guardrail SDK (INT8 ONNX + zero-pickle SafeTensors) for direct/indirect prompt injection, secret redaction, and tool/shell gating with MCP, LangGraph, PydanticAI, and LiteLLM adapters ([PyPI](https://pypi.org/project/bastionlab-guard/)).
 
 ### Jailbreak & Policy Enforcement (Guardrails)
 *Enforce safety policies and block jailbreaks at runtime via rules/validators/DSLs, with optional human-in-the-loop for sensitive actions.*
