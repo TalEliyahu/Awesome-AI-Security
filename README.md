@@ -325,6 +325,7 @@ Curated resources, research, and tools for securing AI systems. Managed by [AISe
 *Prevent secret/PII exfiltration in prompts/outputs via detection, redaction, and policy checks at I/O boundaries.*
 
 - **[Presidio](https://github.com/microsoft/presidio)** [![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/presidio?logo=github&label=&style=social)](https://github.com/microsoft/presidio) - PII/PHI detection & redaction for text, images, and structured data; use as a pre/post-LLM DLP filter and for dataset sanitization.
+- **[Velma PII Redaction Gateway](https://github.com/modulate-ai/velma-pii-redaction-gateway)** [![GitHub Repo stars](https://img.shields.io/github/stars/modulate-ai/velma-pii-redaction-gateway?logo=github&label=&style=social)](https://github.com/modulate-ai/velma-pii-redaction-gateway) - PII/PHI redaction gateway for live call audio and transcripts, using the Modulate Velma API.
 
 ### Monitoring, Logging & Anomaly Detection
 *Collect AI-specific security logs/signals; detect abuse patterns (PI/jailbreak/leakage), enrich alerts, and support forensics.*
