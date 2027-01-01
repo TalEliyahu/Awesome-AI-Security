@@ -352,6 +352,7 @@ Curated resources, research, and tools for securing AI systems. Managed by [AISe
 
 - [OWASP - LLM Applications Cybersecurity & Governance Checklist](https://genai.owasp.org/resource/llm-applications-cybersecurity-and-governance-checklist-english/)
 - [SlowMist - MCP Security Checklist](https://github.com/slowmist/MCP-Security-Checklist) [![GitHub Repo stars](https://img.shields.io/github/stars/slowmist/MCP-Security-Checklist?logo=github&label=&style=social)](https://github.com/slowmist/MCP-Security-Checklist)
+- [AI Stack Security Checklist](https://github.com/AI2ROOT/ai-stack-security-checklist) — Defensive checklist for self-hosted AI stacks: exposure checks, hardening and patch priority.
 
 ---
 
